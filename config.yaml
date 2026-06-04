@@ -1,0 +1,16 @@
+# Flight Search Configuration
+
+# Flight Search Handler timeout settings
+flight_search_handler:
+  timeout: 1000  # Total timeout for flight search handler endpoint
+
+# Provider-specific timeout settings
+providers:
+  airasia:
+    timeout: 200  # Timeout for AirAsia API calls
+  batik:
+    timeout: 200  # Timeout for Batik Air API calls
+  garuda:
+    timeout: 200  # Timeout for Garuda Indonesia API calls
+  lion:
+    timeout: 200  # Timeout for Lion Air API calls

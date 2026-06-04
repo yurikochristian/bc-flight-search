@@ -14,7 +14,7 @@ go run .
 
 **Run options**
 
-- The server is started in `main.go`. By default it uses mock data files located in `mock_data/` for provider responses.
+- The server is started in `main.go`
 
 **Project Structure (high level)**
 

@@ -60,7 +60,7 @@ go run .
 Example curl request to the search endpoint (replace host/port as configured in `main.go`):
 
 ```bash
-curl -s "http://localhost:8080/search?origin=CGK&destination=DPS&departure_date=2025-12-15&passengers=1&cabin_class=economy"
+curl -s "http://localhost:8080/api/v1/flight/search?origin=CGK&destination=DPS&departure_date=2025-12-15&passengers=1&cabin_class=economy"
 ```
 
 Sample response (trimmed to one flight example):
